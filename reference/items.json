@@ -482,6 +482,7 @@
       "The work was part of a series of event-led member benefit experiences for American Express, built as time-bound landing pages around live events."
     ],
     "images": [
+      "assets/work/amex-coachella-iha-silver-award/amex-coachella-landing-page.jpg",
       "assets/work/amex-coachella-iha-silver-award/linkedin-rachel-levine.jpg"
     ],
     "card_image": "assets/work/amex-coachella-iha-silver-award/card.png",
@@ -513,7 +514,10 @@
         "url": "https://web.archive.org/web/20250731183744/https://www.americanexpress.com/en-us/benefits/membership/experiences/coachella/"
       }
     ],
-    "image_caption": "LinkedIn post from Rachel Levine announcing the 2026 IHA Creativity Award Silver win for the AmEx + Coachella landing page."
+    "image_captions": [
+      "The AmEx + Coachella landing page hero.",
+      "LinkedIn post from Rachel Levine announcing the 2026 IHA Creativity Award Silver win for the AmEx + Coachella landing page."
+    ]
   },
   {
     "slug": "code-lab-lessons-reminder",
